@@ -1,0 +1,6 @@
+{
+  "name": "Microelectronics Laboratory",
+  "description": "Animated Flash landing experience and interactive portal for the Microelectronics Laboratory, Department of Electrical, Computer and Biomedical Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
